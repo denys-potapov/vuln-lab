@@ -1,0 +1,9 @@
+name: dart_lab
+description: Small HTTP server used to test SAST call traces.
+publish_to: none
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  sqlite3: ^2.4.0
